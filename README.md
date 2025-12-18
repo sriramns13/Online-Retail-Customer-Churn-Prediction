@@ -172,7 +172,7 @@ jupyter notebook notebooks/Online_Retail_Customer_Churn.ipynb
 
 ## 11. Future Work
 
-Possible next steps: [file:124]
+Possible next steps:
 
 - Explore additional models (e.g., Random Forest, Gradient Boosting) with careful regularization.  
 - Experiment with **cost‑sensitive learning** to directly encode the higher cost of missed churners.  
